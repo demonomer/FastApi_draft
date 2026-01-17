@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  # Сервис управления задачами
+  todo-app:
+    build:
+      context: ./todo_service
+      dockerfile: Dockerfile
+    container_name: todo_container
+    ports:
+      - "8000:8000"
+    restart: always
+
+  # Сервис сокращения ссылок
+  shorten-app:
+    build:
+      context: ./shorten_service
+      dockerfile: Dockerfile
+    container_name: shorten_container
+    ports:
+      - "8001:8001"
+    restart: always
