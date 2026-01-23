@@ -13,7 +13,7 @@
 ---
 
 ## 🛠 Технологический стек
-•   **Язык**: Python 3  
+•   **Язык**: Python 3, SQLite  
 •   **Фреймворк**: FastAPI  
 •   **Сервер**: Uvicorn  
 •   **Контейнеризация**: Docker + Docker Composer    
@@ -44,7 +44,7 @@
   
 1. Подготовка:  
 Перейдите в папку нужного сервиса:  
-cd todo_service  # или shorten_service
+```cd todo_service  # или shorten_service ```  
 
 Создайте и активируйте виртуальное окружение:  
 ```python -m venv venv  ```  
